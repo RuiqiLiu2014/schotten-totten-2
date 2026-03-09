@@ -1,0 +1,56 @@
+# =========================
+# Operating Systems
+# =========================
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux / macOS
+.Trash-*
+.DS_Store
+
+# =========================
+# IDEs: IntelliJ & CLion
+# =========================
+.idea/
+*.iml
+*.iws
+out/
+cmake-build-*/
+
+# =========================
+# C & C++
+# =========================
+# Compiled objects and binaries
+*.o
+*.obj
+*.out
+*.exe
+*.dll
+*.so
+*.a
+*.lib
+
+# Common build folders
+bin/
+build/
+obj/
+
+# =========================
+# Rust (Cargo)
+# =========================
+/target/
+**/*.rs.bk
+
+# =========================
+# Java
+# =========================
+# Compiled class files and packages
+*.class
+*.jar
+*.war
+
+# Maven/Gradle build folders (if you use them later)
+/target/
+.gradle/
